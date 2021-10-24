@@ -9,5 +9,6 @@ In [First Time Setup-Configuration-Radio Control Calibration](https://ardupilot.
   
 > If one of the green bars moves in the incorrect direction reverse the channel **in the transmitter itself**. If it is not possible to reverse the channel in the transmitter you may reverse the channel in ArduPilot by checking the “Reversed” checkbox (Plane and Rover only). If the checkbox is not visible it is possible to reverse the channel by directly **changing the RCx_REVERSED parameter** (where “x” is the input channel from 1 to 4).  
 ## 2. Warning "Hardware safety switch has not been pushed"  
-If you don't have a safety switch, you can try to disable this pre-arm safety check. *SAFETY FIRST*.  
-You can follow the [video](https://www.youtube.com/watch?v=vtd-IsWLqFc) here. 
+If you don't have a safety switch, you can try to disable this pre-arm safety check. Please DO remember **SAFETY FIRST**.  
+You can follow the [video](https://www.youtube.com/watch?v=vtd-IsWLqFc) here to disable it. 
+
