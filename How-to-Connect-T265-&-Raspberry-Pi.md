@@ -7,7 +7,7 @@
 1.Connect the PiConnectLite’s serial cable to one of the autopilot’s telemetry ports. You need to make a 
 
 # Pinout for Raspberry Pi and PixHawk4  
-![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/Pixhawk_layout.png)  
+![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/Pixhawk_layout.png)
 ![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/Pixhawk_Telem.png)  
-![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/RaspberryPi_4b_Pinout1.png)  
+![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/RaspberryPi_4b_Pinout1.png)
 ![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/RaspberryPi_4b_pinout2.png)  
