@@ -5,8 +5,11 @@
 
 # Notice
 ## 1.DIY a cable  
-Connect the PiConnectLite’s serial cable to one of the autopilot’s telemetry ports. You need to make a DIY cable by **yourself**.  
-  
+*Connect the PiConnectLite’s serial cable to one of the autopilot’s telemetry ports. You need to make a DIY cable **by yourself**.  
+* **Things to prepare**  
+1) Pixhawk 4 cable with 6pin  
+2) Female To Female Dupont Jumper Wire Cable  
+
 **Pinout for Raspberry Pi and PixHawk4**
 ![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/Pixhawk_layout.png)
 ![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/Pixhawk_Telem.png)  
