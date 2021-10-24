@@ -11,7 +11,7 @@
 &emsp; 2) Female To Female Dupont Jumper Wire Cable  
 * Cut both wires and solder them together following the picture instructions below.  
 ![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/Pixhawk_Telem.png)  
-Keep those 3 wires on the Pixhawk 4 cable mentioned in the picture above.  
+Keep those 3 wires on the Pixhawk 4 cable.  
 * Please be careful to find the pinouts we need to use on the Raspberry Pi (6,8,10).
 ![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/RaspberryPi_4b_Pinout1.png)
 ![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/RaspberryPi_4b_pinout2.png)  
