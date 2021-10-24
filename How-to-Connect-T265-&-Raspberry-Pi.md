@@ -18,4 +18,4 @@ Keep those 3 wires on the Pixhawk 4 cable.
 * Finally, we need to plug the 6pin head into Telem1 (or Telem2).
 ![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/Pixhawk_layout.png)  
 ## 2. Set Parameters  
-* You should follow [Ardupilot Blog for T265 & Raspberry Pi](https://discuss.ardupilot.org/t/integration-of-ardupilot-and-vio-tracking-camera-part-4-non-ros-bridge-to-mavlink-in-python/44001), and change SERIAL5_BAUD and SERIAL5_PROTOCOL into **SERIAL2_BAUD** and **SERIAL2_PROTOCOL** respectively, for we use COM2.
+* You should follow [Ardupilot Blog for T265 & Raspberry Pi](https://discuss.ardupilot.org/t/integration-of-ardupilot-and-vio-tracking-camera-part-4-non-ros-bridge-to-mavlink-in-python/44001), and change SERIAL5_BAUD and SERIAL5_PROTOCOL into **SERIAL2_BAUD** and **SERIAL2_PROTOCOL** respectively, because we use COM2.
