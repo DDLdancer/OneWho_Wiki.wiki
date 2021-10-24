@@ -23,5 +23,7 @@ Keep those 3 wires on the Pixhawk 4 cable.
 * It is possible that `apt` can't find raspberrypi-kernel-headers. In this case you'll need to add the raspberrypi/debian source to your /etc/apt/sources.list  
 * If you're using ubuntu 20.04, you can run  
 `echo "deb http://archive.raspberrypi.org/debian/ bullseye main" | sudo tee -a /etc/apt/sources.list`  
-then use `wget to get the public key from http://archive.raspberrypi.org/debian/raspberrypi.gpg.key`  
-and use `'apt-key add' to add the key.`
+then use  
+`wget to get the public key from http://archive.raspberrypi.org/debian/raspberrypi.gpg.key`  
+and use  
+`'apt-key add' to add the key.`
