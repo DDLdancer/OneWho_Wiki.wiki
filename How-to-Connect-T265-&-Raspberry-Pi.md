@@ -20,9 +20,12 @@ Keep those 3 wires on the Pixhawk 4 cable.
 * You should follow [Ardupilot Blog for T265 & Raspberry Pi](https://discuss.ardupilot.org/t/integration-of-ardupilot-and-vio-tracking-camera-part-4-non-ros-bridge-to-mavlink-in-python/44001), and change SERIAL5_BAUD and SERIAL5_PROTOCOL into **SERIAL2_BAUD** and **SERIAL2_PROTOCOL** respectively, because we use COM2.  
 ## 3. RaspberryPi configuration for T256
 * [Install Librealsense for ubuntu on raspberry pi](https://ardupilot.org/dev/docs/ros-vio-tracking-camera.html#ros-vio-tracking-camera)  
-* It is possible that `apt` can't find raspberrypi-kernel-headers.  
-In this case you'll need to add the `raspberrypi/debian` source to your `/etc/apt/sources.list`  
+* It is possible that apt can't find raspberrypi-kernel-headers.  
+In this case you'll need to add the raspberrypi/debian source to your /etc/apt/sources.list  
 * If you're using ubuntu 20.04, you can run  
 `echo "deb http://archive.raspberrypi.org/debian/ bullseye main" | sudo tee -a /etc/apt/sources.list`  
-then use `wget` to get the public key. `wget http://archive.raspberrypi.org/debian/raspberrypi.gpg.key`  
+then use wget to get the public key. `wget http://archive.raspberrypi.org/debian/raspberrypi.gpg.key`  
 and use `sudo apt-key add raspberrypi.gpg.key`
+* You may encounter dependency problems when converting CMakeList into MakeFile  
+if GUI related libraries like Vulkan, X11 or RandR is missing, you can try  
+`sudo apt-get install -y libxinerama-dev libxcursor-dev libx11-dev libxext-dev libxrender-dev libxtst-dev libxt-dev xorg-dev libglu1-mesa-dev`  
