@@ -21,12 +21,12 @@ Keep those 3 wires on the Pixhawk 4 cable.
 ## 3. RaspberryPi configuration for T256
 ### Update the system
 ***Do not copy and run the whole code because you'll probably need to check the output of every command and make sure that everything runs smoothly**  
-```
+```shell
 # add RaspberryPi deb source
 echo "deb http://raspbian.raspberrypi.org/raspbian/ buster main contrib non-free rpi" | sudo tee -a /etc/apt/sources.list.d/rpi.list
 echo "deb http://archive.raspberrypi.org/debian/ buster main" | sudo tee -a /etc/apt/sources.list.d/rpi.list
-apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 9165938D90FDDD2E
-apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 82B129927FA3303E
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 9165938D90FDDD2E
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 82B129927FA3303E
 
 # Update system
 sudo apt update
@@ -39,7 +39,7 @@ sudo apt-get install -y libxinerama-dev libxcursor-dev libx11-dev libxext-dev li
 ```
 ### clone and compile librealsense
 ***Note that from this step on you'll probably need to use a network proxy for the Raspberrypi due to terrible internet environment in China**
-```
+```shell
 # Clone the repository under home
 cd ~
 git clone https://github.com/IntelRealSense/librealsense.git
@@ -78,7 +78,7 @@ Plugin T265 and run `rs-enumerate-devices`
 The results above indicate that your of installation of librealsense is successful  
 
 Test pyrealsense2 python wrapper  
-```
+```shell
 export PYTHONPATH=$PYTHONPATH:/usr/lib/python3/dist-packages/pyrealsense2
 cd ~/librealsense/wrappers/python/examples
 python3 t265_example.py
