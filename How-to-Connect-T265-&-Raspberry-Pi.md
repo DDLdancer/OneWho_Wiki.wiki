@@ -20,6 +20,7 @@ Keep those 3 wires on the Pixhawk 4 cable.
 * You should follow [Ardupilot Blog for T265 & Raspberry Pi](https://discuss.ardupilot.org/t/integration-of-ardupilot-and-vio-tracking-camera-part-4-non-ros-bridge-to-mavlink-in-python/44001), and change SERIAL5_BAUD and SERIAL5_PROTOCOL into **SERIAL2_BAUD** and **SERIAL2_PROTOCOL** respectively, because we use COM2.  
 ## 3. RaspberryPi configuration for T256
 ### Update the system
+***Do not copy and run the whole code because you'll probably need to check the output of every command and make sure that everything runs smoothly**  
 ```
 # add RaspberryPi deb source
 echo "deb http://raspbian.raspberrypi.org/raspbian/ buster main contrib non-free rpi" | sudo tee -a /etc/apt/sources.list.d/rpi.list
@@ -79,7 +80,7 @@ The results above indicate that your of installation of librealsense is successf
 Test pyrealsense2 python wrapper  
 ```
 export PYTHONPATH=$PYTHONPATH:/usr/lib/python3/dist-packages/pyrealsense2
-cd cd ~/librealsense/wrappers/python/examples
+cd ~/librealsense/wrappers/python/examples
 python3 t265_example.py
 ```
 You should see a stream of data coming from the T265.  
