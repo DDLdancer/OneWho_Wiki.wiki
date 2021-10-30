@@ -4,7 +4,7 @@
 2.[Ardupilot Blog for T265 & Raspberry Pi](https://discuss.ardupilot.org/t/integration-of-ardupilot-and-vio-tracking-camera-part-4-non-ros-bridge-to-mavlink-in-python/44001)
 
 # Notice
-## 1.DIY a cable  
+## 1. DIY a cable  
 * Connect the PiConnectLite’s serial cable to one of the autopilot’s telemetry ports. You need to make a DIY cable **by yourself**.  
 * **Things to prepare**  
 &emsp; 1) Pixhawk 4 cable with 6pin  
@@ -19,7 +19,7 @@ Keep those 3 wires on the Pixhawk 4 cable.
 ## 2. Set Parameters  
 * You should follow [Ardupilot Blog for T265 & Raspberry Pi](https://discuss.ardupilot.org/t/integration-of-ardupilot-and-vio-tracking-camera-part-4-non-ros-bridge-to-mavlink-in-python/44001), and change SERIAL5_BAUD and SERIAL5_PROTOCOL into **SERIAL2_BAUD** and **SERIAL2_PROTOCOL** respectively, because we use COM2.  
 ## 3. RaspberryPi configuration for T256
-### Update the system
+### 3.1 Update the system
 ***Do not copy and run the whole code because you'll probably need to check the output of every command and make sure that everything runs smoothly**  
 ```shell
 # add RaspberryPi deb source
@@ -37,7 +37,7 @@ sudo apt-get install -y git libssl-dev libusb-1.0-0-dev pkg-config
 sudo apt-get install -y gcc g++ cmake python3-dev raspberrypi-kernel-headers 
 sudo apt-get install -y libxinerama-dev libxcursor-dev libx11-dev libxext-dev libxrender-dev libxtst-dev libxt-dev xorg-dev libglu1-mesa-dev # GUI lib
 ```
-### clone and compile librealsense
+### 3.2 clone and compile librealsense
 ***Note that from this step on you'll probably need to use a network proxy for the Raspberrypi due to terrible internet environment in China**
 ```shell
 # Clone the repository under home
@@ -72,7 +72,7 @@ sudo reboot
 `xarg sudo rm < install_manifest.txt`  
 `rm CMakeCache.txt  `
 
-### Test that librealsense is installed correctly  
+### 3.3 Test that librealsense is installed correctly  
 Plugin T265 and run `rs-enumerate-devices`  
 ![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/rs-enumerate-devices_result.png)  
 The results above indicate that your of installation of librealsense is successful  
