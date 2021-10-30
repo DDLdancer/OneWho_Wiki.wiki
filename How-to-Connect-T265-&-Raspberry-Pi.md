@@ -19,13 +19,57 @@ Keep those 3 wires on the Pixhawk 4 cable.
 ## 2. Set Parameters  
 * You should follow [Ardupilot Blog for T265 & Raspberry Pi](https://discuss.ardupilot.org/t/integration-of-ardupilot-and-vio-tracking-camera-part-4-non-ros-bridge-to-mavlink-in-python/44001), and change SERIAL5_BAUD and SERIAL5_PROTOCOL into **SERIAL2_BAUD** and **SERIAL2_PROTOCOL** respectively, because we use COM2.  
 ## 3. RaspberryPi configuration for T256
-* [Install Librealsense for ubuntu on raspberry pi](https://ardupilot.org/dev/docs/ros-vio-tracking-camera.html#ros-vio-tracking-camera)  
-* It is possible that apt can't find raspberrypi-kernel-headers.  
-In this case you'll need to add the raspberrypi/debian source to your /etc/apt/sources.list  
-* If you're using ubuntu 20.04, you can run  
-`echo "deb http://archive.raspberrypi.org/debian/ bullseye main" | sudo tee -a /etc/apt/sources.list`  
-then use wget to get the public key. `wget http://archive.raspberrypi.org/debian/raspberrypi.gpg.key`  
-and use `sudo apt-key add raspberrypi.gpg.key`
-* You may encounter dependency problems when converting CMakeList into MakeFile  
-if GUI related libraries like Vulkan, X11 or RandR is missing, you can try  
-`sudo apt-get install -y libxinerama-dev libxcursor-dev libx11-dev libxext-dev libxrender-dev libxtst-dev libxt-dev xorg-dev libglu1-mesa-dev`  
+### Update the system
+```
+# add RaspberryPi deb source
+echo "deb http://raspbian.raspberrypi.org/raspbian/ buster main contrib non-free rpi" | sudo tee -a /etc/apt/sources.list.d/rpi.list
+echo "deb http://archive.raspberrypi.org/debian/ buster main" | sudo tee -a /etc/apt/sources.list.d/rpi.list
+apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 9165938D90FDDD2E
+apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 82B129927FA3303E
+
+# Update system
+sudo apt update
+sudo apt upgrade -y
+
+# Install dependencies
+sudo apt-get install -y git libssl-dev libusb-1.0-0-dev pkg-config
+sudo apt-get install -y gcc g++ cmake python3-dev raspberrypi-kernel-headers 
+sudo apt-get install -y libxinerama-dev libxcursor-dev libx11-dev libxext-dev libxrender-dev libxtst-dev libxt-dev xorg-dev libglu1-mesa-dev # GUI lib
+```
+### clone and compile librealsense
+***Note that from this step on you'll probably need to use a network proxy for the Raspberrypi due to terrible internet environment in China**
+```
+# Clone the repository under home
+cd ~
+git clone https://github.com/IntelRealSense/librealsense.git
+
+# Install udev rules
+cd ~/librealsense
+sudo cp config/99-realsense-libusb.rules /etc/udev/rules.d/
+sudo udevadm control --reload-rules && udevadm trigger
+
+# Create the destination directory
+mkdir build && cd build
+
+# Start compiling
+# Probably remove extra files if it's not your first run, see the comments below
+cmake -D CMAKE_BUILD_TYPE="Release" \
+-D FORCE_LIBUVC=ON \
+-D BUILD_PYTHON_BINDINGS=ON \
+-D BUILD_EXAMPLES=ON ..
+
+make -j4
+
+# Install the library if compiling succeeded
+sudo make install
+sudo ldconfig
+
+# Finally, reboot the pi:
+sudo reboot
+```
+**Remove extra files if this is not your first compile**  
+`xarg sudo rm < install_manifest.txt`  
+`rm CMakeCache.txt  `
+
+### Test that librealsense is installed correctly  
+Plugin T265 and run `rs-enumerate-devices`
