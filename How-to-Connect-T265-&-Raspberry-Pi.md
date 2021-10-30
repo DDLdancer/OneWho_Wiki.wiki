@@ -72,4 +72,14 @@ sudo reboot
 `rm CMakeCache.txt  `
 
 ### Test that librealsense is installed correctly  
-Plugin T265 and run `rs-enumerate-devices`
+Plugin T265 and run `rs-enumerate-devices`  
+![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/rs-enumerate-devices_result.png)  
+The results above indicate that your of installation of librealsense is successful  
+
+Test pyrealsense2 python wrapper  
+```
+export PYTHONPATH=$PYTHONPATH:/usr/lib/python3/dist-packages/pyrealsense2
+cd cd ~/librealsense/wrappers/python/examples
+python3 t265_example.py
+```
+You should see a stream of data coming from the T265.  
