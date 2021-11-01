@@ -10,7 +10,7 @@ In [First Time Setup-Configuration-Radio Control Calibration](https://ardupilot.
 > If one of the green bars moves in the incorrect direction reverse the channel **in the transmitter itself**. If it is not possible to reverse the channel in the transmitter you may reverse the channel in ArduPilot by checking the “Reversed” checkbox (Plane and Rover only). If the checkbox is not visible it is possible to reverse the channel by directly **changing the RCx_REVERSED parameter** (where “x” is the input channel from 1 to 4).  
 ## 2. Transimitter setting  
 * [Binding the receiver(FS-i6 & FS-IA6B receiver)](https://www.bilibili.com/video/BV14441157wN/?spm_id_from=333.788.recommend_more_video.0)  
-Another video for [FS-i6](https://www.bilibili.com/video/BV1fz4y1d7t4?from=search&seid=11146832540957081139&spm_id_from=333.337.0.0)  
+Another video for [FS-i6 & FS-IA6 receiver](https://www.bilibili.com/video/BV1fz4y1d7t4?from=search&seid=11146832540957081139&spm_id_from=333.337.0.0)  
 * [Assign radio switches to AUX channels](https://www.bilibili.com/video/av246229106/) (from 0'00'' to 2'50'')  
 ## 3. Warning "Hardware safety switch has not been pushed"  
 If you don't have a safety switch, you can try to disable this pre-arm safety check. Please DO remember **SAFETY FIRST**.  
