@@ -1,6 +1,6 @@
 # Step by step instructions  
 1. [Ardupilot Copter First Time Setup](https://ardupilot.org/copter/docs/initial-setup.html)  
-2. [Ardupilot Copter First Flight](https://ardupilot.org/copter/docs/flying-arducopter.html)  
+2. [Ardupilot Copter First Flight](https://ardupilot.org/copter/docs/flying-arducopter.html) **Remember to do some tuning before your first flight!**
   
 # Notice  
 ## 1. Transmitter calibration  
@@ -19,5 +19,6 @@ You can follow the [video](https://www.youtube.com/watch?v=vtd-IsWLqFc) here to 
 Setup--Optional Hardware--Battery Moniter--Monito  
 Change it to **disable**.  
 ![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/Warning_Battery_1_low_voltage_failsafe.jpg)  
-
-## 5. Set
+![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/Warning_Battery_1_low_voltage_failsafe(2).jpg)  
+## 5. Set Motor Emergency Stop  
+Config--Full Parameter List--Search for "**RCx_OPTION**"--Change parameter to **41**  
