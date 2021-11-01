@@ -18,4 +18,6 @@ You can follow the [video](https://www.youtube.com/watch?v=vtd-IsWLqFc) here to 
 ## 4. Warning "Prearm: Battery 1 Low Voltage Failsafe"  
 Setup--Optional Hardware--Battery Moniter--Monito  
 Change it to **disable**.  
+![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/Warning_Battery_1_low_voltage_failsafe.jpg)  
+
 ## 5. Set
