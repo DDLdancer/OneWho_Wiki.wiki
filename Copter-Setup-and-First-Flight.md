@@ -14,5 +14,8 @@ Another video for [FS-i6](https://www.bilibili.com/video/BV1fz4y1d7t4?from=searc
 * [Assign radio switches to AUX channels](https://www.bilibili.com/video/av246229106/) (from 0'00'' to 2'50'')  
 ## 3. Warning "Hardware safety switch has not been pushed"  
 If you don't have a safety switch, you can try to disable this pre-arm safety check. Please DO remember **SAFETY FIRST**.  
-You can follow the [video](https://www.youtube.com/watch?v=vtd-IsWLqFc) here to disable it. 
-
+You can follow the [video](https://www.youtube.com/watch?v=vtd-IsWLqFc) here to disable it.  
+## 4. Warning "Prearm: Battery 1 Low Voltage Failsafe"  
+Setup--Optional Hardware--Battery Moniter--Monito  
+Change it to **disable**.  
+## 5. Set
