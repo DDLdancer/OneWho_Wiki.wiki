@@ -1,7 +1,7 @@
 # Step by step instructions  
 1. [Ardupilot Copter First Time Setup](https://ardupilot.org/copter/docs/initial-setup.html)  
 2. [Ardupilot Copter First Flight](https://ardupilot.org/copter/docs/flying-arducopter.html) **Remember to do some tuning before your first flight!**  
-3. [Tuning Process](https://ardupilot.org/copter/docs/tuning-process-instructions.html)
+3. [Tuning Process](https://ardupilot.org/copter/docs/tuning-process-instructions.html) Follow this at least to **Test AltHold**.  
 4. [Pixhawk飞控教程](http://pix.1yuav.com/missionplannerzhong-fei-xing-mo-shi-quan-bu-xian-shi-unknown.html)
   
 # Notice  
