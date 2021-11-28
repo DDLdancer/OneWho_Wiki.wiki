@@ -23,3 +23,4 @@ Change it to **disable**.
 ![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/Warning_Battery_1_low_voltage_failsafe(2).jpg)  
 ## 5. Set Motor Emergency Stop  
 Config--Full Parameter List--Search for "**RCx_OPTION**"--Change parameter to **41**  
+other settings [--->](https://ardupilot.org/copter/docs/common-auxiliary-functions.html#common-auxiliary-functions)
