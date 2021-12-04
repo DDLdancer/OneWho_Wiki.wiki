@@ -2,8 +2,8 @@
 1. [Ardupilot Copter First Time Setup](https://ardupilot.org/copter/docs/initial-setup.html)  
 2. [Ardupilot Copter First Flight](https://ardupilot.org/copter/docs/flying-arducopter.html) **Remember to do some tuning before your first flight!**  
 3. [Tuning Process](https://ardupilot.org/copter/docs/tuning-process-instructions.html) Follow this at least to **Test AltHold**.  
-4. [Pixhawk飞控教程](http://pix.1yuav.com/missionplannerzhong-fei-xing-mo-shi-quan-bu-xian-shi-unknown.html)  
-5. [淘宝远航科技模型—PIXhawk飞控基础调试教程步骤](bilibili.com/video/BV1m7411Z7je?p=3)
+4. [Pixhawk飞控教程](http://pix.1yuav.com/)  
+5. [淘宝远航科技模型—PIXhawk飞控基础调试教程步骤](https://www.bilibili.com/video/BV1m7411Z7je?p=3)
   
 # Notice  
 ## 1. Transmitter calibration  
