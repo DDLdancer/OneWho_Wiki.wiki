@@ -13,8 +13,8 @@
 * Cut both wires and solder them together following the picture instructions below.  
 ![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/Pixhawk_Telem.png)  
 Keep those 3 wires on the Pixhawk 4 cable.  
-* Please be careful to find the pinouts we need to use on the Raspberry Pi (6,8,10).
-![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/RaspberryPi_4b_Pinout2.png)
+* Please be careful to find the pinouts we need to use on the Raspberry Pi (6,8,10).  
+![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/RaspberryPi_4b_pinout2.png)
 * Finally, we need to plug the 6pin head into Telem1 (or Telem2).
 ![](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/Pixhawk_layout.png)  
 ## 2. Set Parameters  
