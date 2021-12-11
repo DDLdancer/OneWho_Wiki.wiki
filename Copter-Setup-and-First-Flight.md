@@ -18,6 +18,7 @@ Another video for [FS-i6 & FS-IA6 receiver](https://www.bilibili.com/video/BV1fz
 ## 3. Warning "Hardware safety switch has not been pushed"  
 If you don't have a safety switch, you can try to disable this pre-arm safety check. Please DO remember **SAFETY FIRST**.  
 You can follow the [video](https://www.youtube.com/watch?v=vtd-IsWLqFc) here to disable it.  
+BRD_SAFETYENABLE to 0  
 ## 4. Warning "Prearm: Battery 1 Low Voltage Failsafe"  
 Setup--Optional Hardware--Battery Moniter--Monito  
 Change it to **disable**.  
