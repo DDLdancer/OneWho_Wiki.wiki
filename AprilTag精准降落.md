@@ -5,8 +5,18 @@
 ### 2.1 二维码生成
 * 下载[Openmv](https://openmv.io/pages/download)这里选用的是linux版本  
 * 找到下载的源文件，赋予运行权限  
-`sudo chmod +x openmv-ide-linux-x86_64-2.6.5.run （这里要修改为自己下载的版本名称）`
-
+`sudo chmod +x openmv-ide-linux-x86_64-2.6.5.run`（这里要修改为自己下载的版本名称）
+* 在源文件下载的目录下运行  
+`./openmv-ide-linux-x86_64-2.6.5.run`  
+* 然后选择 工具---机器视觉---ApirlTag生成器---TAG36H11，在弹出的对话框中选择需要的标签数量和对应的ID(这里选择的是TAG36H11)  
+* 安装相关软件包
+`mkdir -p ~/catkin_ws/src                # Make a new workspace 
+cd ~/catkin_ws/src                      # Navigate to the source space
+git clone https://github.com/AprilRobotics/apriltag.git      # Clone Apriltag library
+git clone https://github.com/AprilRobotics/apriltag_ros.git  # Clone Apriltag ROS wrapper
+cd ~/catkin_ws                          # Navigate to the workspace
+rosdep install --from-paths src --ignore-src -r -y  # Install any missing packages
+catkin build    # Build all packages in the workspace (catkin_make_isolated will work also)`
 
 # AprilTag精准降落
 参考资料：  
