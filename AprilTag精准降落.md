@@ -3,8 +3,8 @@
 这一部分简介可见这份教程的[**一到三**](https://zhuanlan.zhihu.com/p/381079949)  
 ## 2. AprilTag功能包使用
 ### 2.1 二维码生成
-下载[Openmv](https://openmv.io/pages/download)这里选用的是linux版本  
-找到下载的源文件，赋予运行权限
+* 下载[Openmv](https://openmv.io/pages/download)这里选用的是linux版本  
+* 找到下载的源文件，赋予运行权限  
 `sudo chmod +x openmv-ide-linux-x86_64-2.6.5.run （这里要修改为自己下载的版本名称）`
 
 
