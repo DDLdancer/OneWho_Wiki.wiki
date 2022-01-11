@@ -2,7 +2,9 @@
 ## 1. AprilTag基本知识
 这一部分简介可见这份教程的[**一到三**](https://zhuanlan.zhihu.com/p/381079949)  
 ## 2. AprilTag功能包使用
-### 
+### 2.1 二维码生成
+下载[Openmv](https://openmv.io/pages/download)  
+
 
 # AprilTag精准降落
 参考资料：  
