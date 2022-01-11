@@ -2,7 +2,6 @@
 ## 1. AprilTag基本知识
 这一部分简介可见这份教程的[**一到三**](https://zhuanlan.zhihu.com/p/381079949)  
 ## 2. AprilTag功能包使用
-### 2.1 二维码生成
 * 下载[Openmv](https://openmv.io/pages/download)这里选用的是linux版本  
 * 找到下载的源文件，赋予运行权限  
 `sudo chmod +x openmv-ide-linux-x86_64-2.6.5.run`（这里要修改为自己下载的版本名称）
@@ -29,13 +28,28 @@
 `roscore`  
 * 打开一个新终端，先进入/catkin_ws/src/apriltag_ros/launch文件夹，再运行usb_cam中的launch文件，如果可以成功运行看到图像则安装成功。   
 `roslaunch usb_cam usb_cam-test.launch`  
-* 标定时，先运行如下命令。再利用已有的棋盘格进行标定。  
-`rosrun camera_calibration cameracalibrator.py --size 8x5 --square 0.028 image:=/usb_cam/image_raw camera:=/usb_cam`  
-size：棋盘内角点的个数，行*列  
+* 标定时，先运行如下命令。再利用已有的棋盘格进行标定（打印一张A4）。  
+`rosrun camera_calibration cameracalibrator.py --size 8x5 --square 0.026 image:=/usb_cam/image_raw camera:=/usb_cam`  
+size：棋盘内角点的个数，行*列（8x5中间不能用“*”，是字母“x”；数角点！！）  
 square：一个格子的边长，单位是m  
-image：摄像头发布的图像话题明  
+image：摄像头发布的图像话题明（此处需要根据实际情况修改为自己相机发布的话题，可以通过 rostopic list 查看）  
 camera：相机名  
-* 
+* 标定  
+为了达到良好的标定效果，需要在摄像机周围移动标定板，并完成以下基本需求：  
+（1）移动标定板到画面的最左、右，最上、下方。  
+（2）移动标定板到视野的最近和最远处。  
+（3）移动标定板使其充满整个画面。  
+（4）保持标定板倾斜状态并使其移动到画面的最左、右，最上、下方 。  
+当标定板移动到画面的最左、右方时，此时，窗口的x会达到最小或满值。同理，y指示标定板的在画面的上下位置，size表示标定板在视野中的距离，也可以理解为标定板离摄像头的远近。skew为标定板在视野中的倾斜位置。每次移动之后，请保持标定板不动直到窗口出现高亮提示。  
+直到条形变为绿色。当calibrate按钮亮起时，代表已经有足够的数据进行摄像头的标定，此时请按下calibrate并等待一分钟左右，标定界面会变成灰色，无法进行操作，属于正常情况。然后点击save，再点击COMMIT。  
+* 启动apriltag_ros  
+可以参考此处[2.2 运行AprilTag_ros包](https://blog.csdn.net/weixin_41866783/article/details/119632574)  
+* 启动rqt_image_view  
+话题选择 /tag_detectios_image，就可以观看到带有标签高亮的图像  
+* 启动rviz  
+`rosrun rviz rviz`  
+将固定坐标设置为 相机的坐标系（这里为 /usb_cam），并且[添加TF模块](https://blog.csdn.net/liweibin1994/article/details/53115639?utm_medium=distribute.pc_aggpage_search_result.none-task-blog-2~aggregatepage~first_rank_ecpm_v1~rank_v31_ecpm-2-53115639.pc_agg_new_rank&utm_term=rviz%E6%80%8E%E4%B9%88%E6%98%BE%E7%A4%BATF&spm=1000.2123.3001.4430)，就可以实时看见每个tag相对于相机的位置和方向了  
+
 
 # AprilTag精准降落
 参考资料：  
