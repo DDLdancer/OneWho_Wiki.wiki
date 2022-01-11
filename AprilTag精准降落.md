@@ -31,7 +31,10 @@
 `roslaunch usb_cam usb_cam-test.launch`  
 * 标定时，先运行如下命令。再利用已有的棋盘格进行标定。  
 `rosrun camera_calibration cameracalibrator.py --size 8x5 --square 0.028 image:=/usb_cam/image_raw camera:=/usb_cam`  
-size：棋盘内角点的个数，行*列  square：一个格子的边长，单位是m  image：摄像头发布的图像话题明  camera：相机名  
+size：棋盘内角点的个数，行*列  
+square：一个格子的边长，单位是m  
+image：摄像头发布的图像话题明  
+camera：相机名  
 * 
 
 # AprilTag精准降落
