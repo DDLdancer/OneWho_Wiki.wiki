@@ -1,5 +1,8 @@
 # 热身：利用笔记本摄像头识别、标定AprilTag  
-## 1. 熟悉相关的
+## 1. AprilTag基本知识
+这一部分简介可见这份教程的[**一到三**](https://zhuanlan.zhihu.com/p/381079949)  
+## 2. AprilTag功能包使用
+### 
 
 # AprilTag精准降落
 参考资料：  
