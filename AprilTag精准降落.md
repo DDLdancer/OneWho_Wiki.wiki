@@ -45,6 +45,7 @@ camera：相机名
 * 启动apriltag_ros  
 可以参考此处[2.2 运行AprilTag_ros包](https://blog.csdn.net/weixin_41866783/article/details/119632574)  
 * 启动rqt_image_view  
+`rqt_image_view`  
 话题选择 /tag_detectios_image，就可以观看到带有标签高亮的图像  
 * 启动rviz  
 `rosrun rviz rviz`  
