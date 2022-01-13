@@ -54,5 +54,6 @@ camera：相机名
 
 # AprilTag精准降落
 参考资料：  
-1. [Precision Landing with Realsense T265 Camera and AprilTag - Part ½](https://discuss.ardupilot.org/t/precision-landing-with-realsense-t265-camera-and-apriltag-part-1-2/48978)  
-2. [Precision Landing with ROS, Realsense T265 Camera and AprilTag 3 - Part 2⁄2](https://discuss.ardupilot.org/t/precision-landing-with-ros-realsense-t265-camera-and-apriltag-3-part-2-2/51493)  
+1. [Integration of ArduPilot and VIO tracking camera](https://discuss.ardupilot.org/t/integration-of-ardupilot-and-vio-tracking-camera-part-2-complete-installation-and-indoor-non-gps-flights/43405)
+2. [Precision Landing with Realsense T265 Camera and AprilTag - Part ½](https://discuss.ardupilot.org/t/precision-landing-with-realsense-t265-camera-and-apriltag-part-1-2/48978)  
+3. [Precision Landing with ROS, Realsense T265 Camera and AprilTag 3 - Part 2⁄2](https://discuss.ardupilot.org/t/precision-landing-with-ros-realsense-t265-camera-and-apriltag-3-part-2-2/51493)  
