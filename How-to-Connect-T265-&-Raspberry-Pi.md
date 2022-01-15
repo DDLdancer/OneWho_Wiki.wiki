@@ -85,4 +85,36 @@ export PYTHONPATH=$PYTHONPATH:/usr/lib/python3/dist-packages/pyrealsense2
 cd ~/librealsense/wrappers/python/examples
 python3 t265_example.py
 ```
-You should see a stream of data coming from the T265.  
+You should see a stream of data coming from the T265.
+
+### 3.4 Install realsense-ros
+Create a catkin workspace and init it  
+**if you already have a workspace you won't need to do this**
+```shell
+mkdir -p ~/catkin_ws/src
+cd ~/catkin_ws/src/
+catkin_init_workspace
+echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+```  
+Get into your workspace and clone realsense-ros package from github
+```shell
+cd ~/catkin_ws/src
+git clone https://github.com/pal-robotics/ddynamic_reconfigure.git
+git clone https://github.com/IntelRealSense/realsense-ros.git
+cd realsense-ros/
+git checkout `git tag | sort -V | grep -P "^2.\d+\.\d+" | tail -1`
+```  
+and start compiling
+```shell
+cd ~/catkin_ws
+catkin_make clean
+catkin_make -DCATKIN_ENABLE_TESTING=False -DCMAKE_BUILD_TYPE=Release
+catkin_make install
+```  
+### 3.5 Test realsense-ros  
+run
+`roslaunch realsense2_camera rs_camera.launch`  
+you'll be able to see  
+![realsense roslaunch success](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/realsense-roslaunch.PNG)  
+"Realsense Node Is Up" suggests that realsense camera is running
