@@ -37,7 +37,6 @@ cat
 less
 sudo
 sudo su
-top
 ``` 
 
 ```shell
