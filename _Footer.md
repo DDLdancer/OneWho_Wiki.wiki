@@ -10,7 +10,8 @@ mkdir build && cd build
 cmake ..
 make
 cmake --build . -t pypangolin_pip_install
-```
+```  
+
 ### OpenCV
 ```
 sudo apt-get install build-essential
@@ -22,5 +23,6 @@ mkdir build && cd build
 cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..
 make
 sudo make install
-```
+```  
+
 ### 
