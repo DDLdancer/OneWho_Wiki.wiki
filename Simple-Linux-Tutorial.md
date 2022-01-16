@@ -27,6 +27,7 @@ mkdir
 rm
 cp
 mv
+C-c
 ```  
 工具：man tldr
 
@@ -59,3 +60,11 @@ ls -al | grep rc
 
 # 4. 环境变量
 which命令
+
+# 6. 工具
+```shell
+tmux
+fzf
+top
+```
+scp
