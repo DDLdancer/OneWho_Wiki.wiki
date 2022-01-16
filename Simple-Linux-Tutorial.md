@@ -61,6 +61,9 @@ ls -al | grep rc
 # 4. 环境变量
 which命令
 
+# 5. bashrc
+`source`
+
 # 6. 工具
 ```shell
 tmux
