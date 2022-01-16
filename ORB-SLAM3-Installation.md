@@ -1,6 +1,8 @@
 # ORB-SLAM3 Installation
 The official installation guide can be seen on (https://github.com/UZ-SLAMLab/ORB_SLAM3)
+
 ## 1. Prerequisites
+
 ### Pangolin
 ```
 cd ~
@@ -30,3 +32,21 @@ sudo make install
 ```
 sudo apt-get install libeigen3-dev
 ```
+
+### Python
+```
+sudo apt install libpython2.7-dev
+```
+
+## 2. Install ORB-SLAM3
+```
+cd ~
+git clone https://github.com/UZ-SLAMLab/ORB_SLAM3.git ORB_SLAM3
+cd ORB_SLAM3
+chmod +x build.sh
+./build.sh
+```
+If it reports errors like this:
+`error: ‘slots_reference’ was not declared in this scope #387`  
+then try:
+`sed -i 's/++11/++14/g' CMakeLists.txt` and rerun `./build.sh`
