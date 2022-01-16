@@ -1,5 +1,6 @@
 # ORB-SLAM3 Installation
-## 1. Prerequsites
+The official installation guide can be seen on (https://github.com/UZ-SLAMLab/ORB_SLAM3)
+## 1. Prerequisites
 ### Pangolin
 ```
 cd ~
@@ -25,4 +26,7 @@ make
 sudo make install
 ```  
 
-### 
+### Eigen3
+```
+sudo apt-get install libeigen3-dev
+```
