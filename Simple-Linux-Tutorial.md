@@ -49,5 +49,10 @@ hello
 
 ls -al | grep rc
 ```
-# 3. 环境变量
+# 3. 文件系统
+根目录？
+/usr?
+/var?
+
+# 4. 环境变量
 which命令
