@@ -11,7 +11,7 @@ cd Pangolin
 ./scripts/install_prerequisites.sh --dry-run recommended
 mkdir build && cd build
 cmake ..
-make
+make -j4
 cmake --build . -t pypangolin_pip_install
 ```  
 
@@ -24,7 +24,7 @@ git clone https://github.com/opencv/opencv.git
 cd opencv
 mkdir build && cd build
 cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..
-make
+make -j4
 sudo make install
 ```  
 
