@@ -28,6 +28,7 @@ rm
 cp
 mv
 ```  
+工具：man tldr
 
 ```shell
 echo
@@ -35,6 +36,7 @@ cat
 less
 sudo
 sudo su
+top
 ``` 
 
 ```shell
@@ -49,6 +51,7 @@ hello
 
 ls -al | grep rc
 ```
+
 # 3. 文件系统
 根目录？
 /usr?
