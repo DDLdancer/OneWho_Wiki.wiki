@@ -120,8 +120,9 @@ tmux #多开窗口以及防断开
 fzf #文件查找工具以及C-r最佳替代
 top #CPU,内存查看与管理
 ```
-`scp #与本机传输文件`
+`scp #与本机传输文件,在本机执行`
 
 # 7. 编译运行 or apt-get
 C：源码文件->二进制文件  
 python: 源码文件+python程序直接执行  
+实例:librealsense的编译与安装  
