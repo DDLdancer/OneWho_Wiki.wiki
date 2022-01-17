@@ -111,8 +111,10 @@ ROS相关
 `which`工具  
 
 # 5. bashrc
-`source`  
+那么环境变量怎么设呢?  
+**example:自己写个python程序**    
 `export`  
+`source`  
 
 # 6. 工具
 ```shell
@@ -125,4 +127,6 @@ top #CPU,内存查看与管理
 # 7. 编译运行 or apt-get
 C：源码文件->二进制文件  
 python: 源码文件+python程序直接执行  
-实例:librealsense的编译与安装  
+**实例:**
+1. librealsense的编译与安装  
+2. ros包的安装    
