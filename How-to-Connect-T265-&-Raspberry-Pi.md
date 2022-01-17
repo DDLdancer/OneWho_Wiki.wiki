@@ -85,9 +85,16 @@ export PYTHONPATH=$PYTHONPATH:/usr/lib/python3/dist-packages/pyrealsense2
 cd ~/librealsense/wrappers/python/examples
 python3 t265_example.py
 ```
-You should see a stream of data coming from the T265.
+You should see a stream of data coming from the T265.  
 
-### 3.4 Install realsense-ros
+
+### 3.4 Install python's Apriltags
+_*requires opencv2_  
+
+
+### 3.5 
+
+### 4.1 Install realsense-ros
 Create a catkin workspace and init it  
 **if you already have a workspace you won't need to do this**
 ```shell
@@ -112,9 +119,10 @@ catkin_make clean
 catkin_make -DCATKIN_ENABLE_TESTING=False -DCMAKE_BUILD_TYPE=Release
 catkin_make install
 ```  
-### 3.5 Test realsense-ros  
+### 4.2 Test realsense-ros  
 run
 `roslaunch realsense2_camera rs_camera.launch`  
 you'll be able to see  
 ![realsense roslaunch success](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/realsense-roslaunch.PNG)  
-"Realsense Node Is Up" suggests that realsense camera is running
+"Realsense Node Is Up" suggests that realsense camera is running  
+
