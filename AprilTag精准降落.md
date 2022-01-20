@@ -59,4 +59,4 @@ camera：相机名
 3. [Precision Landing with ROS, Realsense T265 Camera and AprilTag 3 - Part 2⁄2](https://discuss.ardupilot.org/t/precision-landing-with-ros-realsense-t265-camera-and-apriltag-3-part-2-2/51493)  
 4. [Integration of ArduPilot and VIO tracking camera (Part 4): non-ROS bridge to MAVLink in Python](https://discuss.ardupilot.org/t/integration-of-ardupilot-and-vio-tracking-camera-part-4-non-ros-bridge-to-mavlink-in-python/44001/5)
 ## 注意事项：
-### 1.需要修改rs-t265文件
+### 1. 在参考资料4中，“3. ArduPilot parameters”部分需要注意，调参时应该根据自己飞控固件版本进行，若为V4.1.0则需根据如下[链接](https://ardupilot.org/copter/docs/common-vio-tracking-camera.html)中的Configure ArduPilot部分完成调试。
