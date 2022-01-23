@@ -62,5 +62,11 @@ camera：相机名
 1. 在参考资料4中，“3. ArduPilot parameters”部分需要注意，调参时应该根据自己飞控固件版本进行，若为V4.1.0则需根据如下[链接](https://ardupilot.org/copter/docs/common-vio-tracking-camera.html)中Configure ArduPilot的For ArduPilot-4.1 (and later)部分完成调试。  
 
 # 无人机识别AprilTag自主飞行
-1. [搭建环境](https://ardupilot.org/dev/docs/building-setup-linux.html)
-2. [SITL学习](https://ardupilot.org/dev/docs/sitl-simulator-software-in-the-loop.html#sitl-simulator-software-in-the-loop)
+## 1. [搭建环境](https://ardupilot.org/dev/docs/building-setup-linux.html)  
+注意**Cloning with the command line**步骤不要落下  
+```
+cd ardupilot
+git submodule update --init --recursive
+```
+**Add some directories to your search path (Facultative)**一步也许要做，需要添加$PATH  
+## 2. [SITL学习](https://ardupilot.org/dev/docs/sitl-simulator-software-in-the-loop.html#sitl-simulator-software-in-the-loop)
