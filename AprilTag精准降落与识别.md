@@ -69,4 +69,40 @@ cd ardupilot
 git submodule update --init --recursive
 ```
  **Add some directories to your search path (Facultative)** 一步也许要做，需要添加$PATH  
-## 2. [SITL学习](https://ardupilot.org/dev/docs/sitl-simulator-software-in-the-loop.html#sitl-simulator-software-in-the-loop)
+## 2. [SITL学习](https://ardupilot.org/dev/docs/sitl-simulator-software-in-the-loop.html#sitl-simulator-software-in-the-loop)  
+## 3. [Dronekit Learning](https://dronekit-python.readthedocs.io/en/latest/about/index.html)  
+可能问题1：如果在运行examples时遇到了SITL下模拟无人机无法起飞的状况，原因可能是如这个[问题讨论](https://github.com/dronekit/dronekit-python/issues/1083#issuecomment-761582531)所述。可尝试如下操作：  
+```
+sudo pip uninstall pymavlink  #this removes the buggy version 
+sudo pip install pymavlink==2.4.8
+```  
+如果报错  
+```
+ERROR: Error while checking for conflicts. Please file an issue on pip's issue tracker: https://github.com/pypa/pip/issues/new                           
+Traceback (most recent call last):                                                                                                                       
+  File "/usr/local/lib/python2.7/dist-packages/pip/_internal/commands/install.py", line 518, in _determine_conflicts                                     
+    return check_install_conflicts(to_install)                                                                                                           
+  File "/usr/local/lib/python2.7/dist-packages/pip/_internal/operations/check.py", line 105, in check_install_conflicts                                  
+    package_set, _ = create_package_set_from_installed()                                                                                                 
+  File "/usr/local/lib/python2.7/dist-packages/pip/_internal/operations/check.py", line 47, in create_package_set_from_installed                         
+    package_set[name] = PackageDetails(dist.version, dist.requires())                                                                                    
+  File "/usr/local/lib/python2.7/dist-packages/pip/_vendor/pkg_resources/__init__.py", line 2736, in requires                                            
+    dm = self._dep_map                                                                                                                                   
+  File "/usr/local/lib/python2.7/dist-packages/pip/_vendor/pkg_resources/__init__.py", line 3023, in _dep_map                                            
+    self.__dep_map = self._compute_dependencies()                                                                                                        
+  File "/usr/local/lib/python2.7/dist-packages/pip/_vendor/pkg_resources/__init__.py", line 3032, in _compute_dependencies                               
+    for req in self._parsed_pkg_info.get_all('Requires-Dist') or []:                                                                                     
+  File "/usr/local/lib/python2.7/dist-packages/pip/_vendor/pkg_resources/__init__.py", line 3014, in _parsed_pkg_info                                    
+    metadata = self.get_metadata(self.PKG_INFO)                                                                                                          
+  File "/usr/local/lib/python2.7/dist-packages/pip/_vendor/pkg_resources/__init__.py", line 1420, in get_metadata                                        
+    value = self._get(path)                                                                                                                              
+  File "/usr/local/lib/python2.7/dist-packages/pip/_vendor/pkg_resources/__init__.py", line 1616, in _get                                                
+    with open(path, 'rb') as stream:                                                                                                                     
+IOError: [Errno 2] No such file or directory: '/home/hauser/.local/lib/python2.7/site-packages/pymavlink-2.4.19.dist-info/METADATA'                      
+Installing collected packages: pymavlink                                                                                                                 
+  Attempting uninstall: pymavlink                                                                                                                        
+    Found existing installation: pymavlink 2.4.19                                                                                                        
+ERROR: Could not install packages due to an EnvironmentError: [Errno 2] No such file or directory: '/home/hauser/.local/lib/python2.7/site-packages/pymav
+link-2.4.19.dist-info/RECORD'                          
+```
+可以尝试如下链接中的解决方案：[链接](https://github.com/googleapis/google-cloud-python/issues/6647#issuecomment-462816835)
