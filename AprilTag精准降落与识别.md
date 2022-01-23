@@ -68,5 +68,5 @@ camera：相机名
 cd ardupilot
 git submodule update --init --recursive
 ```
-**Add some directories to your search path (Facultative)**一步也许要做，需要添加$PATH  
+ **Add some directories to your search path (Facultative)** 一步也许要做，需要添加$PATH  
 ## 2. [SITL学习](https://ardupilot.org/dev/docs/sitl-simulator-software-in-the-loop.html#sitl-simulator-software-in-the-loop)
