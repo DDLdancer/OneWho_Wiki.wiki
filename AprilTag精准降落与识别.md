@@ -63,3 +63,4 @@ camera：相机名
 
 # 无人机识别AprilTag自主飞行
 1. [搭建环境](https://ardupilot.org/dev/docs/building-setup-linux.html)
+2. [SITL学习](https://ardupilot.org/dev/docs/sitl-simulator-software-in-the-loop.html#sitl-simulator-software-in-the-loop)
