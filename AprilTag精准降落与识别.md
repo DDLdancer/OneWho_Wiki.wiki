@@ -107,3 +107,7 @@ ERROR: Could not install packages due to an EnvironmentError: [Errno 2] No such 
 link-2.4.19.dist-info/RECORD'                          
 ```
 可以尝试如下链接中的解决方案：[链接](https://github.com/googleapis/google-cloud-python/issues/6647#issuecomment-462816835)
+
+# 注意事项：
+## 1.室内飞行需要额外的传感器以保证Altitude的准确性（仅用T265并不可靠）  
+此处我们以TFmini plus单点激光雷达为例，可根据这个[教程](https://ardupilot.org/copter/docs/common-benewake-tfmini-lidar.html)进行配置。如果使用pixhawk4需要使用UART串口，但同样使用的是SERIAL4，故基本流程和教程中一致。此外还应修改EKF参数，以使飞控可以用上传感器数据。
