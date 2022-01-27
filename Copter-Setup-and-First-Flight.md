@@ -29,4 +29,5 @@ Config--Full Parameter List--Search for "**RCx_OPTION**"--Change parameter to **
 other settings [--->](https://ardupilot.org/copter/docs/common-auxiliary-functions.html#common-auxiliary-functions)  
 ## 6. [Pixhawk4 Pinouts](http://www.holybro.com/manual/Pixhawk4-Pinouts.pdf)  
 ## 7. [Pixhawk2.4.8 Pinouts](https://ardupilot.org/copter/docs/common-pixhawk-overview.html)  
-## 8. ![GPS Pinouts](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/GPS%E6%8E%A5%E5%8F%A3%E5%AE%9A%E4%B9%89.jpg)
+## 8. GPS Pinouts  
+![GPS Pinouts](https://github.com/DDLdancer/OneWho_Wiki/blob/main/image/GPS%E6%8E%A5%E5%8F%A3%E5%AE%9A%E4%B9%89.jpg)
