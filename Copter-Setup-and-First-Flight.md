@@ -27,4 +27,5 @@ Change it to **disable**.
 ## 5. Set Motor Emergency Stop  
 Config--Full Parameter List--Search for "**RCx_OPTION**"--Change parameter to **31**  
 other settings [--->](https://ardupilot.org/copter/docs/common-auxiliary-functions.html#common-auxiliary-functions)  
-## 6. Pixhawk4 Pinouts (http://www.holybro.com/manual/Pixhawk4-Pinouts.pdf)
+## 6. [Pixhawk4 Pinouts](http://www.holybro.com/manual/Pixhawk4-Pinouts.pdf)  
+## 7. [Pixhawk2.4.8 Pinouts](https://ardupilot.org/copter/docs/common-pixhawk-overview.html)
